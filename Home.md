@@ -4,7 +4,7 @@ Aladin group Aibolem 🎯 🅱ÅR|ㅁჼ
 
 ㅎ맴 
 
-ЯRune's presented by my grand parants both 😷 💊 Medi©'ჼ 
+ЯRune's presented sience 1932 by my grand parants both 😷 💊 Medi©'ჼ 
 
 
 https://aladin.cds.unistra.fr/AladinLite/
